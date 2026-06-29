@@ -1,0 +1,6 @@
+{
+  "name": "Game Buddy World Cup Bracket",
+  "description": "An interactive, functional World Cup tournament bracket.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
